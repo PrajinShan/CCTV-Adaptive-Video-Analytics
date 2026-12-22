@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\praji\OneDrive\Documents\PROJECTS\CCTV project\CCD-Adaptive-Video-Analytics\recorder.py", line 41, in <module>
+    import config
+ModuleNotFoundError: No module named 'config'
